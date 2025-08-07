@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>User Profile</title>
+  <link rel="stylesheet" href="Profile.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="logo">Echo</div>
+      <div class="icons">
+        <img class="avatar" src="Anime1.png" alt="avatar" />
+      </div>
+    </div>
+
+    <div class="back-follow">
+  <a href="Home.html">
+    <img class="back-arrow" src="Arow.png" alt="arrow" />
+  </a>
+  <div class="follow-stats">
+    <div><strong>3</strong><br>Followers</div>
+    <div><strong>3</strong><br>Following</div>
+  </div>
+</div>
+    <form class="form">
+      <label>Change name</label>
+      <input type="text" value="Kakushii" />
+
+      <label>Birthday</label>
+      <input type="text" value="Feb 07, 2004" />
+
+      <label>Location</label>
+      <input type="text" value="Bogo City Cebu" />
+
+      <label>Hobbies</label>
+      <textarea rows="4">Anime,Game,Art</textarea>
+
+      <button type="submit" class="save-btn">Save</button>
+    </form>
+
+    <div class="logout-container">
+  <button class="logout-btn" onclick="window.location.href='Splash.html'">Log out</button>
+</div>
+  </div>
+</body>
+</html>

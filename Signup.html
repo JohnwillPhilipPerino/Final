@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up</title>
+  <link rel="stylesheet" href="Signup.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="top-circle">
+      <h1>Sign Up</h1>
+      <p>Create your account, to launch our app</p>
+    </div>
+
+    <div class="avatar-section">
+      <img src="Anime.png" alt="Avatar" class="avatar-img" />
+    </div>
+
+    <form class="signup-form">
+  <label>Username</label>
+  <input type="text" placeholder="Username" />
+
+  <label>Email</label>
+  <input type="email" placeholder="Email@.com" />
+
+  <label>Password</label>
+  <input type="password" placeholder="Min 8 Characters" />
+
+  <button type="submit">Submit</button>
+</form>
+<script>
+  document.querySelector('.signup-form').onsubmit = function(e) {
+    e.preventDefault();
+    window.location.href = 'Home.html';
+  };
+</script>
+    </form>
+  </div>
+</body>
+</html>

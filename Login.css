@@ -1,0 +1,193 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  height: 100%;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom, #bfc7a1 0%, #e94e3a 60%, #f7961d 100%);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 10px;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 400px;
+  align-items: center;
+}
+
+.login-header {
+  background: #8aac79;
+  width: 100%;
+  border-bottom-left-radius: 200px 100px;
+  border-bottom-right-radius: 200px 100px;
+  text-align: center;
+  padding: 40px 20px;
+  margin-bottom: 30px;
+}
+
+.login-header h1 {
+  font-size: 2.2rem;
+  font-weight: bold;
+  color: #111;
+  margin-bottom: 8px;
+}
+
+.login-header p {
+  color: #111;
+  font-size: 1rem;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 16px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+label {
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #222;
+  font-size: 1rem;
+}
+
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 22px;
+  background-color: #a5b68d;
+  font-size: 1rem;
+  color: #222;
+  outline: none;
+}
+
+.password-field {
+  display: flex;
+  align-items: center;
+  background-color: #a5b68d;
+  border-radius: 22px;
+  padding-right: 14px;
+}
+
+.password-field input {
+  border-radius: 22px;
+  border: none;
+  flex: 1;
+  padding: 14px;
+  background: transparent;
+}
+
+.eye-icon {
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.95rem;
+  color: #222;
+}
+
+.options label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: normal;
+}
+
+.options a {
+  text-decoration: underline;
+  color: #222;
+}
+
+.login-btn {
+  width: 100%;
+  background-color: #a5b68d;
+  color: #000;
+  padding: 14px;
+  font-size: 1.1rem;
+  border-radius: 22px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  font-size: 0.95rem;
+  color: #222;
+}
+
+.divider span {
+  flex: 1;
+  height: 2px;
+  background: #222;
+  margin: 0 10px;
+  opacity: 0.7;
+}
+
+.google-btn {
+  width: 100%;
+  background-color: #a5b68d;
+  padding: 14px;
+  border: none;
+  border-radius: 22px;
+  font-size: 1rem;
+  color: #222;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.google-btn img {
+  width: 24px;
+  height: 24px;
+  background: white;
+  border-radius: 4px;
+}
+
+.signup-text {
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+.signup-text a {
+  color: #000;
+  font-weight: bold;
+  text-decoration: underline;
+}
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.remember {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: normal;
+  color: #222;
+}

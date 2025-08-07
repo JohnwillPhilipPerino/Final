@@ -1,0 +1,134 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background: linear-gradient(to bottom, #f43f5e, #f97316);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: start;
+}
+
+.container {
+  width: 100%;
+  max-width: 350px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.logo {
+  background-color: #A3B18A;
+  padding: 5px 20px;
+  border-bottom-right-radius: 100px;
+  font-family: cursive;
+  font-style: italic;
+  font-size: 30px;
+}
+
+.icons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.help {
+  width: 30px;
+  height: 30px;
+  background: black;
+  color: white;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 30px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.back-follow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.back-arrow {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+}
+
+.follow-stats {
+  display: flex;
+  gap: 40px;
+  text-align: center;
+  font-size: 16px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+label {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+input[type="text"],
+textarea {
+  background-color: #A3B18A;
+  border: none;
+  border-radius: 20px;
+  padding: 10px;
+  font-size: 14px;
+  outline: none;
+}
+
+textarea {
+  resize: none;
+  border-radius: 15px;
+}
+
+.save-btn {
+  background-color: #A3B18A;
+  border: none;
+  border-radius: 20px;
+  padding: 10px;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.logout-container {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+
+.logout-btn {
+  background-color: #A3B18A;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
